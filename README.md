@@ -2,7 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=150&section=header&text=DDONGPAL's%20GitHub&fontSize=42" />
 
-<h3>Hi! I'm Donghyun Kim, an AI/CV Research Engineer.</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=Fira+Code&weight=600&size=20&pause=1000&color=3B82F6&width=650&lines=Hi!+I'm+Donghyun+Kim%2C+an+AI%2FCV+Research+Engineer." alt="Typing SVG" />
+</p>
 
 M.S. Student in ECE @ Inha Univ.<br/>
 Focusing on <b>Object Detection</b>, <b>Parameter Efficient Fine Tuning (PEFT)</b>, and <b>Continual Learning</b>.
